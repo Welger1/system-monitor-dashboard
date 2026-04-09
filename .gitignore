@@ -1,0 +1,16 @@
+# Pythonin omat väliaikaistiedostot (käännetty koodi)
+__pycache__/
+*.py[cod]
+
+# Virtuaaliympäristöt (nämä asennetaan aina uudestaan konekohtaisesti)
+venv/
+.venv/
+env/
+
+# Käyttöjärjestelmän turhat tiedostot
+.DS_Store
+Thumbs.db
+
+# Mahdolliset salasanat tai API-avaimet (erittäin tärkeä kyberturvan kannalta!)
+.env
+secrets.json
